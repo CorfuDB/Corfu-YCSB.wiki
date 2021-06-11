@@ -4,7 +4,7 @@ The results correspond to workloada (50% reads 50% writes) and use a single Corf
 
 **Setup:**
 
-Single node, 28 CPU, 252 GB Memory, 3 x 600GB SSD (in raid0 configuration).
+Single bare metal node, 28 CPU, 252 GB Memory, 3 x 600GB SSD (in raid0 configuration).
 
 
 **One node comparison (in-memory vs persistent-mode-fsync vs persistent-mode-periodic-fsync):**
